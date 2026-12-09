@@ -1,0 +1,98 @@
+{
+ "checked": "2026-12-07",
+ "rate_date": "2026-12-07",
+ "gbp_per_eur": 0.8367,
+ "mean_year": 2022,
+ "countries": [
+  {
+   "code": "DE",
+   "name": "Germany",
+   "currency": "EUR",
+   "source": "de_bluecard",
+   "early": {
+    "amount": 45934.2,
+    "per": "year",
+    "route": "EU Blue Card for engineers and new graduates"
+   },
+   "standard": {
+    "amount": 50700,
+    "per": "year",
+    "route": "EU Blue Card, standard"
+   },
+   "professionals_mean": 73798
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "currency": "EUR",
+   "source": "nl_ind",
+   "early": {
+    "amount": 3122,
+    "per": "month",
+    "route": "Highly skilled migrant, graduates with an orientation year"
+   },
+   "standard": {
+    "amount": 4357,
+    "per": "month",
+    "route": "Highly skilled migrant, under 30 years"
+   },
+   "professionals_mean": 67760
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "currency": "EUR",
+   "source": "fr_talent",
+   "early": {
+    "amount": 39582,
+    "per": "year",
+    "route": "Talent permit, with a French national degree"
+   },
+   "standard": {
+    "amount": 59373,
+    "per": "year",
+    "route": "Talent permit, EU Blue Card"
+   },
+   "professionals_mean": 52408
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "currency": "EUR",
+   "source": "ie_permit",
+   "early": {
+    "amount": 36849,
+    "per": "year",
+    "route": "Critical Skills permit, recent graduates"
+   },
+   "standard": {
+    "amount": 40909,
+    "per": "year",
+    "route": "Critical Skills permit, with a relevant degree"
+   },
+   "professionals_mean": 70522
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "currency": "GBP",
+   "source": "uk_visa",
+   "early": {
+    "amount": 33400,
+    "per": "year",
+    "route": "Skilled Worker, lower rate (for example under 26)"
+   },
+   "standard": {
+    "amount": 41700,
+    "per": "year",
+    "route": "Skilled Worker, standard (or the going rate if higher)"
+   },
+   "professionals_mean": null
+  }
+ ],
+ "brazil": {
+  "minimum_wage_2022": 1212,
+  "floor_multiple_8h": 8.5
+ },
+ "brl_per_eur": 6.1798
+}

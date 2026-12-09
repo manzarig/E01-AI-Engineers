@@ -1,0 +1,64 @@
+{
+ "checked": "2026-12-07",
+ "ilo": {
+  "mechanical": 0.32,
+  "software": 0.53,
+  "data_entry": 0.7
+ },
+ "ai_use": {
+  "manufacturing": {
+   "2024": 10.6,
+   "2025": 17.3
+  },
+  "all": {
+   "2024": 13.5,
+   "2025": 20.0
+  }
+ },
+ "young": [
+  {
+   "code": "DE",
+   "name": "Germany",
+   "under30": 47575
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "under30": 45349
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "under30": 32821
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "under30": 48618
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "under30": 30028
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "under30": 30003
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "under30": 25239
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "under30": 18178
+  }
+ ],
+ "brazil_papers": {
+  "works": 292,
+  "top10_pct": 16.8
+ }
+}

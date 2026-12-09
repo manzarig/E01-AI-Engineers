@@ -1,0 +1,106 @@
+{
+ "Simulation set-up with language models": [
+  {
+   "what": "315 CFD benchmark cases",
+   "result": "82.1 % of cases ran. 68.1 % passed a physical fidelity measure.",
+   "title": "ChatCFD: A Large Language Model‐Driven Agent for End‐to‐End Computational Fluid Dynamics Automation with Structured Knowledge and Reasoning",
+   "year": 2026,
+   "doi": "https://doi.org/10.1002/aidi.202500174",
+   "type": "article"
+  },
+  {
+   "what": "21 flow cases, fine-tuned model",
+   "result": "82.6 % success on the first attempt.",
+   "title": "Fine-tuning a large language model for automating computational fluid dynamics simulations",
+   "year": 2025,
+   "doi": "https://doi.org/10.1016/j.taml.2025.100594",
+   "type": "article"
+  },
+  {
+   "what": "Finite element coding trials (preprint)",
+   "result": "One model and agent set-up: success in three of three attempts 77.1 %, in at least one of three 96.5 %.",
+   "title": "Scientific Coding with Large Language Models: Evidence from Finite Element Analysis",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2611.21176",
+   "type": "preprint"
+  },
+  {
+   "what": "Study of CFD set-up",
+   "result": "Prompts without examples often fail in complex set-ups. The authors ask for expert supervision.",
+   "title": "A status quo investigation of large-language models for cost-effective computational fluid dynamics automation with OpenFOAMGPT",
+   "year": 2025,
+   "doi": "https://doi.org/10.1016/j.taml.2025.100623",
+   "type": "article"
+  }
+ ],
+ "CAD and design with language models": [
+  {
+   "what": "Text to CAD code, held-out models",
+   "result": "A vision model judged 65.4 % of outputs as a match with the reference.",
+   "title": "Text-to-CadQuery: Automating CAD Model Generation from Text with Scalable Large Language Models",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/tase.2026.3756050",
+   "type": "article"
+  },
+  {
+   "what": "Text-based design tasks",
+   "result": "Failures in geometric reasoning, multi-step calculation and conflicting constraints.",
+   "title": "Evaluating large language models on text-based engineering design tasks: performance gaps and failure modes",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/s00163-026-00504-1",
+   "type": "article"
+  },
+  {
+   "what": "Agents on engineering workflows (preprint)",
+   "result": "The best of 11 agents reached 75.0 % overall.",
+   "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2612.06015",
+   "type": "preprint"
+  }
+ ],
+ "Safety and certification": [
+  {
+   "what": "Review with automotive experts, 2019",
+   "result": "The authors report that ISO 26262 largely conflicts with the nature of deep neural networks.",
+   "title": "Safely Entering the Deep: A Review of Verification and Validation for Machine Learning and a Challenge Elicitation in the Automotive Industry",
+   "year": 2019,
+   "doi": "https://doi.org/10.2991/jase.d.190131.001",
+   "type": "article"
+  },
+  {
+   "what": "Landing gear, safe-life assessment",
+   "result": "The paper proposes a certification approach. It is a proposal, not a certificate.",
+   "title": "Certification of machine learning algorithms for safe-life assessment of landing gear",
+   "year": 2022,
+   "doi": "https://doi.org/10.3389/fspas.2022.896877",
+   "type": "article"
+  }
+ ],
+ "Money: maintenance": [
+  {
+   "what": "Offshore wind, cost model",
+   "result": "Up to 8 % of direct operation cost saved. Assumption: monitoring finds 25 % of major generator and gearbox failures.",
+   "title": "Cost Benefit of Implementing Advanced Monitoring and Predictive Maintenance Strategies for Offshore Wind Farms",
+   "year": 2021,
+   "doi": "https://doi.org/10.3390/en14164922",
+   "type": "article"
+  },
+  {
+   "what": "Metalworking digital twin, one implementation",
+   "result": "Return on investment of 233 % over 5 years, as the authors report it.",
+   "title": "Digital twin integration in metalworking: enhancing efficiency and predictive maintenance",
+   "year": 2025,
+   "doi": "https://doi.org/10.3389/fmech.2025.1655565",
+   "type": "article"
+  },
+  {
+   "what": "Space systems, simulated missions",
+   "result": "11 % estimated cost saving over five years. The result is from simulation.",
+   "title": "Deep Learning-Based Predictive Maintenance in Space Engineering",
+   "year": 2025,
+   "doi": "https://doi.org/10.63345/wjftcse.v1.i4.111",
+   "type": "article"
+  }
+ ]
+}
